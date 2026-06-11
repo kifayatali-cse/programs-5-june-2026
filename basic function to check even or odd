@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+// Function that returns a string literal
+const char* checkEvenOdd(int number) {
+    if (number % 2 == 0) {
+        return "Even";
+    } else {
+        return "Odd";
+    }
+}
+
+int main() {
+    int num1 = 7;
+    int num2 = 12;
+
+    // Testing the function
+    printf("%d is %s\n", num1, checkEvenOdd(num1)); // Output: 7 is Odd
+    printf("%d is %s\n", num2, checkEvenOdd(num2)); // Output: 12 is Even
+
+    return 0;
+}
