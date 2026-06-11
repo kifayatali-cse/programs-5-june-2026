@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+// Function to check and print if a number is even or odd
+void checkEvenOdd(int number) {
+    if (number % 2 == 0) {
+        printf("%d is Even\n", number);
+    } else {
+        printf("%d is Odd\n", number);
+    }
+}
+
+int main() {
+    // Testing the function with different numbers
+    checkEvenOdd(15); // Output: 15 is Odd
+    checkEvenOdd(42); // Output: 42 is Even
+    checkEvenOdd(0);  // Output: 0 is Even
+
+    return 0;
+}
